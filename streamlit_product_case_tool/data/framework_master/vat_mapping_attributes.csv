@@ -1,0 +1,23 @@
+﻿screening_criterion,defect_attribute,required_vat_capability,trace_reason
+Treatment applicability,material_loss,supports_material_build_up,Keep if VAT has the operative capability to recover material loss
+Treatment applicability,surface_wear,addresses_surface_wear,Keep if VAT can act on surface wear/scoring/fretting defects
+Treatment applicability,crack_fracture,supports_crack_repair,Keep if VAT can repair/stabilize cracks or fractures
+Treatment applicability,dimensional_deviation,supports_geometry_correction,Keep if VAT can restore geometry/tolerance/profile
+Treatment applicability,deformation_distortion,supports_geometry_correction,Keep if VAT can correct distortion or geometry loss
+Treatment applicability,broken_feature,addresses_broken_feature,Keep if VAT can act on broken/local feature damage
+Treatment applicability,contamination_deposit,addresses_contamination_deposit,Keep if VAT can address contamination/deposit
+Treatment applicability,seizure_motion_impairment,addresses_seizure_motion_impairment,Keep if VAT can address seizure or impaired motion
+Treatment applicability,structural_section,suited_for_structural_section,Keep if VAT is suitable for structural sections
+Treatment applicability,rotating_surface,suited_for_rotating_surface,Keep if VAT is suitable for rotating surfaces
+Treatment applicability,bore_seat,suited_for_bore_seat,Keep if VAT is suitable for bore/seat features
+Treatment applicability,interface_joint,suited_for_interface_joint,Keep if VAT is suitable for interface or joint features
+Treatment applicability,flow_surface,suited_for_flow_surface,Keep if VAT is suitable for flow-path surfaces
+Treatment applicability,sensing_feature,suited_for_sensing_feature,Keep if VAT is suitable for sensing-related features
+Treatment applicability,fastening_feature,suited_for_fastening_feature,Keep if VAT is suitable for fastening features
+Restoration sufficiency,surface_wear,supports_surface_finishing,Keep if VAT can restore surface condition sufficiently
+Restoration sufficiency,material_loss,supports_material_build_up,Keep if VAT can rebuild lost material
+Restoration sufficiency,deformation_distortion,supports_geometry_correction,Keep if VAT can restore distorted geometry
+Restoration sufficiency,dimensional_deviation,supports_geometry_correction,Keep if VAT can restore tolerance/profile
+Restoration sufficiency,crack_fracture,supports_crack_repair,Keep if VAT can repair/stabilize crack/fracture condition
+Restoration sufficiency,broken_feature,supports_local_feature_reconstruction,Keep if VAT can reconstruct local feature damage
+Restoration sufficiency,contamination_deposit,addresses_contamination_deposit,Keep if VAT can remove/resolve contamination burden

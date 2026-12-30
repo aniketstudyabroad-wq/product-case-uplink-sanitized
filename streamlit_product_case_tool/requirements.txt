@@ -1,0 +1,9 @@
+streamlit
+pandas
+openpyxl
+xlsxwriter
+python-docx
+pypdf
+pymupdf
+openai
+requests

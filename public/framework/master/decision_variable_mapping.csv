@@ -1,0 +1,20 @@
+﻿decision_variable,defect_attribute,required_vat_capability,trace_reason
+Functional Recovery pass/fail,seizure_motion_impairment,addresses_seizure_motion_impairment,"Maps active defect attributes to the functional role of the part. Only triggered active attributes are evaluated; non-triggered attributes must be ignored, not failed."
+Functional Recovery pass/fail,flow_surface,suited_for_flow_surface,
+Functional Recovery pass/fail,rotating_surface,suited_for_rotating_surface,
+Functional Recovery pass/fail,sensing_feature,suited_for_sensing_feature,
+Structural Integrity & Safety pass/fail,contamination_deposit,addresses_contamination_deposit,"Only where contamination affects motion, flow, sensing, or operating function"
+Structural Integrity & Safety pass/fail,crack_fracture,supports_crack_repair,
+Structural Integrity & Safety pass/fail,structural_section,suited_for_structural_section,
+Geometric Compatibility pass/fail,deformation_distortion,supports_geometry_correction,Distortion can create unsafe misalignment or stress
+Geometric Compatibility pass/fail,dimensional_deviation,supports_geometry_correction,
+Geometric Compatibility pass/fail,interface_joint,suited_for_interface_joint,
+Geometric Compatibility pass/fail,bore_seat,suited_for_bore_seat,"Only where sensing feature requires physical location, fit, or alignment"
+Geometric Compatibility pass/fail,sensing_feature,suited_for_sensing_feature,
+Remaining restoration requirement,material_loss,supports_material_build_up,Maps active defect attributes to residual restoration burden after VAT. Uses operative restoration capabilities and primary defect attributes only.
+Remaining restoration requirement,surface_wear,supports_surface_finishing,
+Remaining restoration requirement,broken_feature,supports_local_feature_reconstruction,
+Remaining restoration requirement,crack_fracture,supports_crack_repair,
+Remaining restoration requirement,dimensional_deviation,supports_geometry_correction,
+Remaining restoration requirement,deformation_distortion,supports_geometry_correction,
+Remaining restoration requirement,contamination_deposit,addresses_contamination_deposit,

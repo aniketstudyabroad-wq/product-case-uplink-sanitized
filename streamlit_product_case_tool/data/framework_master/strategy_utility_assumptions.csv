@@ -1,0 +1,5 @@
+﻿circular_strategy,utility_factor_x,x_confidence,notes
+Remanufacturing Integration,1.0,Engineering estimate,Replace with organization-specific assumption if available
+Refurbished/Reconditioned,0.9,Engineering estimate,Edit after stakeholder validation
+Repaired,0.5,Engineering estimate,Edit after stakeholder validation
+Recycling / Material Recovery,1.0,Engineering estimate,Keep explicit in thesis to avoid confusion
